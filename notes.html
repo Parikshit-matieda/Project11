@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>LearnLite • Notes</title>
+    <link rel="stylesheet" href="assets/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <h1>LearnLite</h1>
+        <p class="tagline">Course Notes: HTML, CSS, JavaScript</p>
+      </div>
+    </header>
+    <main class="container">
+      <section class="card">
+        <h2>Notes</h2>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:12px;">
+          <select id="subject">
+            <option value="">All Subjects</option>
+            <option value="html">HTML</option>
+            <option value="css">CSS</option>
+            <option value="javascript">JavaScript</option>
+          </select>
+          <input id="q" type="search" placeholder="Search notes..." style="flex:1;"/>
+        </div>
+        <div id="notes-empty" class="muted" style="display:none;">No notes yet.</div>
+        <ul id="notes-list" class="course-list"></ul>
+      </section>
+
+      <section class="card">
+        <h2>Add a Note</h2>
+        <form id="note-form">
+          <label>
+            Subject
+            <select id="note-subject" name="subject" required>
+              <option value="html">HTML</option>
+              <option value="css">CSS</option>
+              <option value="javascript">JavaScript</option>
+            </select>
+          </label>
+          <label>
+            Title
+            <input id="note-title" name="title" type="text" required placeholder="e.g. Box Model"/>
+          </label>
+          <label>
+            Content
+            <textarea id="note-content" name="content" rows="5" required placeholder="Write your note..."></textarea>
+          </label>
+          <button type="submit">Add Note</button>
+          <span id="note-status" class="form-status" aria-live="polite"></span>
+        </form>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container">LearnLite • Notes</div>
+    </footer>
+    <script src="assets/notes.js"></script>
+  </body>
+  </html>
+
+
+
